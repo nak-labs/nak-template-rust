@@ -19,8 +19,8 @@ fn render(frame: &Frame, ui: &mut Ui, app: &mut App) {
         _ => {}
     }
 
-    let theme = ui.theme;
-    let root = Style::new().pad(24).gap(16).bg(theme.bg);
+    let palette = ui.palette;
+    let root = Style::new().pad(24).gap(16).bg(palette.bg);
     ui.container(root, |ui| {
         ui.text(Style::new().font_size(24), "My App");
         let panel = ui.style_panel().pad(24).gap(16);

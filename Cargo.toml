@@ -7,7 +7,7 @@ publish = false
 [workspace]
 
 [dependencies]
-nak-sdk = "0.1"
+nak-sdk = "0.2"
 
 [profile.release]
 opt-level = 3

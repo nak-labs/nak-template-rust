@@ -20,7 +20,7 @@ nak-pack build --key my.key
 nak my-app.nak
 ```
 
-`nak-pack build` combines two steps into one: running `cargo build --release` for `riscv32im-unknown-none-elf` and signing the resulting ELF into `my-app.nak` beside `Cargo.toml` (equivalent to running `cargo build --release` followed by `nak-pack pack target/riscv32im-unknown-none-elf/release/my-app --key my.key --out my-app.nak`). `rust-toolchain.toml` installs the target on the first build.
+`nak-pack build` combines two steps into one: running `cargo build --release` for `riscv32im-unknown-none-elf` and signing the resulting ELF into `my-app.nak` beside `Cargo.toml` (equivalent to running `cargo build --release` followed by `nak-pack pack target/riscv32im-unknown-none-elf/release/my-app --key my.key --out my-app.nak`). `rust-toolchain.toml` installs the target on the first build. The build also writes `my-app.sym`, which gives the banner of a crash its function, file, and line.
 
 ## Next steps
 
