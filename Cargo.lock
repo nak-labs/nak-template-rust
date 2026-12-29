@@ -31,18 +31,18 @@ dependencies = [
 
 [[package]]
 name = "nak-abi"
-version = "0.2.0"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9fe1a3d0cca02d1cc1aafb751a912a33245bdc4fc2db60de8cdec23f88643471"
+checksum = "ddb0cf31eca11ba5986b61d263e42ba86ddee96fdf7172caf61b6fe8c70168d4"
 dependencies = [
  "bytemuck",
 ]
 
 [[package]]
 name = "nak-sdk"
-version = "0.2.0"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "66196be644cedc714e71962c5046681adf2063aff37b8609fd28d71467f8d79e"
+checksum = "8788d8b4b33d9b7cc04bf358e329cea63627b0f5bb55c9cbcb42af5e15765608"
 dependencies = [
  "nak-abi",
  "nak-ui",
@@ -50,9 +50,9 @@ dependencies = [
 
 [[package]]
 name = "nak-ui"
-version = "0.2.0"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "967ef6dd5a9b171d4330ead9d0e1d74bc392354f4e6bb4016c8aa46694108679"
+checksum = "de85322fce86bbc7f773c28773ffcbce1cf8e1886f738879ee818a6a22aff2b4"
 dependencies = [
  "nak-abi",
 ]
